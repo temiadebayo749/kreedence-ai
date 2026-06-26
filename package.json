@@ -1,0 +1,13 @@
+{
+  "name": "kreedence",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Private AI credit, yield, and inheritance protocol on Solana",
+  "scripts": {
+    "dev:backend": "cd backend && uvicorn main:app --reload --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "anchor:build": "anchor build",
+    "anchor:test": "anchor test"
+  }
+}

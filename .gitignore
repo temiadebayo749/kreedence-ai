@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+target/
+.anchor/
+.env
+.env.local
+backend/.env
+backend/venv/
+__pycache__/
+*.pyc
+.Dython_cache/
+test-ledger/
+.DS_Store
